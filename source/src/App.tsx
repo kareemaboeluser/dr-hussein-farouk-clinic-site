@@ -8,7 +8,7 @@ const BRANCHES = [
     lines: ['ميدان سفنكس، ٧ شارع أحمد عرابي مع شارع جامعة الدول العربية، بجوار بنك QNB، داخل مركز عيادات ProCare Clinics، الدور الأول.'],
     tels: ['01556114002'],
     hours: ['السبت والأربعاء ٤ — ١٠ م', 'الثلاثاء ٧ — ١٠ م', 'الخميس ٤ — ٩ م'],
-    map: 'https://bit.ly/3qFOjoI',
+    map: 'https://maps.app.goo.gl/ZcQfsDnqmRHqXsdV9',
     mapLabel: 'لوكيشن العيادة',
   },
   {
