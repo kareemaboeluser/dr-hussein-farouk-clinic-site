@@ -15,3 +15,5 @@
 .f-map{font-family:var(--f-t)!important}
 .f-snum{font-family:var(--f-t)!important}
 .f-fb{font-family:var(--f-t)!important}
+/* qa-typo: Arabic labels never take letter-spacing */
+footer p{letter-spacing:normal!important}
