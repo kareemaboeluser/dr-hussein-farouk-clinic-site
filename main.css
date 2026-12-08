@@ -7,3 +7,11 @@
 .f-map{letter-spacing:normal!important}
 .f-snum{letter-spacing:normal!important}
 .f-fb{letter-spacing:normal!important}
+
+/* qa-mono */
+.f-lab{font-family:var(--f-t)!important}
+.f-count{font-family:var(--f-t)!important}
+.f-city{font-family:var(--f-t)!important}
+.f-map{font-family:var(--f-t)!important}
+.f-snum{font-family:var(--f-t)!important}
+.f-fb{font-family:var(--f-t)!important}
